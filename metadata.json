@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Samjhao AI",
+  "description": "A smart document simplifier that turns complex jargon into easy-to-understand language using Gemini 3 Flash. Upload documents or images and get instant clarity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
